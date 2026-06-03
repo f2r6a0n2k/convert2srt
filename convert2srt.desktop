@@ -1,0 +1,33 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+MimeType=audio/*;video/*;
+X-KDE-AuthorizeAction=shell_access
+Actions=tiny;base;small;medium;large
+X-KDE-Priority=TopLevel
+X-KDE-Submenu=In SRT umwandeln
+
+[Desktop Action tiny]
+Name=Modell: tiny (schnell)
+Icon=text-x-srt
+Exec=/bin/bash /home/frank/.local/bin/convert2srt.sh %f tiny
+
+[Desktop Action base]
+Name=Modell: base (empfohlen)
+Icon=text-x-srt
+Exec=/bin/bash /home/frank/.local/bin/convert2srt.sh %f base
+
+[Desktop Action small]
+Name=Modell: small (genauer)
+Icon=text-x-srt
+Exec=/bin/bash /home/frank/.local/bin/convert2srt.sh %f small
+
+[Desktop Action medium]
+Name=Modell: medium (langsamer)
+Icon=text-x-srt
+Exec=/bin/bash /home/frank/.local/bin/convert2srt.sh %f medium
+
+[Desktop Action large]
+Name=Modell: large (sehr langsam)
+Icon=text-x-srt
+Exec=/bin/bash /home/frank/.local/bin/convert2srt.sh %f large
